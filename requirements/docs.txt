@@ -106,9 +106,9 @@ pallets-sphinx-themes==2.5.0
     # via -r requirements/docs.in
 pika==1.4.4
     # via -r requirements/app.in
-pydantic==2.14.1
+pydantic==2.14.2
     # via rstcheck-core
-pydantic-core==2.50.1
+pydantic-core==2.50.2
     # via pydantic
 pygments==2.21.0
     # via
@@ -201,7 +201,7 @@ uwsgi==2.0.31
     # via -r requirements/app.in
 werkzeug==3.1.9
     # via flask
-wrapt==2.5.1
+wrapt==2.5.2
     # via deprecated
 wtforms==3.2.2
     # via flask-inputs
