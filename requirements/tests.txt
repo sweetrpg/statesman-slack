@@ -19,9 +19,9 @@ blinker==1.9.0
     #   sentry-sdk
 cachelib==0.14.0
     # via flask-session
-cachetools==7.3.2
+cachetools==7.3.3
     # via tox
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   requests
     #   sentry-sdk
@@ -41,7 +41,7 @@ deprecated==1.3.1
     # via limits
 distlib==0.4.4
     # via virtualenv
-exceptiongroup==1.3.1
+exceptiongroup==1.3.2
     # via pytest
 filelock==4.1.0
     # via
@@ -107,7 +107,7 @@ packaging==26.3
     #   pytest
     #   tox
     #   virtualenv
-pika==1.4.4
+pika==1.5.0
     # via -r requirements/app.in
 platformdirs==4.12.4
     # via
@@ -128,13 +128,13 @@ pytest==9.2.0
     #   pytest-cov
 pytest-cov==7.1.0
     # via -r requirements/tests.in
-python-discovery==1.9.5
+python-discovery==1.9.6
     # via
     #   tox
     #   virtualenv
 python-dotenv==1.2.4
     # via -r requirements/app.in
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via -r requirements/app.in
 redis==7.4.1
     # via
@@ -182,7 +182,7 @@ urllib3==2.8.0
     #   sentry-sdk
 uwsgi==2.0.31
     # via -r requirements/app.in
-virtualenv==21.15.6
+virtualenv==21.15.12
     # via tox
 werkzeug==3.1.9
     # via flask
